@@ -70,3 +70,6 @@ The Online Bookstore platform will serve as an online marketplace for buying, se
 ## Conclusion
 
 Our Online Bookstore aims to provide a comprehensive and user-friendly platform for book enthusiasts to explore, purchase, and enjoy their favorite literary works. By adhering to the functional and non-functional requirements outlined in this Software Requirements Specification, we strive to deliver a secure, reliable, and enjoyable online shopping experience for our users.
+
+![Untitled Diagram drawio](https://github.com/anasshahrouri1/test_markup/assets/93866419/79af5244-1823-4c33-8078-e6a8c856208e)
+
